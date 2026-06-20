@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Abdullah 👋</h1>
 
 <p align="center">
-  Software Engineer building AI powered products and scalable backends &nbsp;•&nbsp; 📍 Pakistan
+  Full-Stack Engineer & Co-Founder &nbsp;•&nbsp; I build AI-powered products, fast &nbsp;•&nbsp; 📍 Pakistan
 </p>
 
 <p align="center">
@@ -17,9 +17,23 @@
 
 ---
 
-🔭 **[SpaceScope](https://github.com/ABAbdulah/computer-storage-health-audit)** · [Live site](https://space-scope-nine.vercel.app/) — a free, open source disk analyzer for Windows. It maps every gigabyte visually, finds hidden space hogs like the Docker/WSL disk and stray `node_modules`, and clears caches safely. Built with `Electron` · `React` · `TypeScript`.
+### What I bring to the table
 
-💼 I also build AI WhatsApp learning bots, resume AI tools, and production backends. Some of it lives in private repos, happy to walk through any of it.
+I'm a full-stack engineer who ships production AI systems end-to-end — backend architecture, RAG pipelines, LLM integration, and polished frontends — without needing a team to hold my hand. I've done this both as an employee building systems serving large user bases, and as a co-founder taking products from zero to working platform.
+
+- 🧠 **AI/ML in production** — RAG pipelines, LLM routing across local and hosted models, fine-tuning, and chatbot systems used by real users, not just demos
+- ⚙️ **Full-stack delivery** — Node.js, TypeScript, React, PostgreSQL, FastAPI; comfortable owning a feature from database schema to deployed UI
+- 🚀 **Startup speed** — I've co-founded and built full platforms (web + backend + AI layer) from scratch, including go-to-market and client-facing work
+- 🔬 **Research-grade foundation** — research internship at FAIR (Meta), CS degree from FAST-NUCES
+- 🤖 **AI-augmented engineering** — I use AI tooling (Claude Code included) as a core part of my workflow, which means faster iteration without cutting corners on quality
+
+**What this means for a team:** I don't just write code — I scope ambiguous problems, ship working products, and move at a pace usually associated with much larger teams.
+
+---
+
+🔭 **[SpaceScope](https://github.com/ABAbdulah/computer-storage-health-audit)** · [Live site](https://space-scope-nine.vercel.app) — a free, open-source disk analyzer for Windows. Maps every gigabyte visually, finds hidden space hogs like the Docker/WSL disk and stray `node_modules`, and clears caches safely. Built with `Electron` · `React` · `TypeScript`.
+
+💼 Beyond this, I build AI WhatsApp learning bots, AI calling agents, resume tools, and production backends for startups — most of it in private repos. Happy to walk through the architecture or results on request.
 
 ---
 
