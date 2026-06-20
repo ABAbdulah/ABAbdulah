@@ -17,7 +17,7 @@
 
 ---
 
-🔭 **[SpaceScope](https://github.com/ABAbdulah/computer-storage-health-audit)** · [Live site](https://spacescope.vercel.app) — a free, open source disk analyzer for Windows. It maps every gigabyte visually, finds hidden space hogs like the Docker/WSL disk and stray `node_modules`, and clears caches safely. Built with `Electron` · `React` · `TypeScript`.
+🔭 **[SpaceScope](https://github.com/ABAbdulah/computer-storage-health-audit)** · [Live site](https://space-scope-nine.vercel.app/) — a free, open source disk analyzer for Windows. It maps every gigabyte visually, finds hidden space hogs like the Docker/WSL disk and stray `node_modules`, and clears caches safely. Built with `Electron` · `React` · `TypeScript`.
 
 💼 I also build AI WhatsApp learning bots, resume AI tools, and production backends. Some of it lives in private repos, happy to walk through any of it.
 
